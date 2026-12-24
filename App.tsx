@@ -7,7 +7,8 @@ import ArrayBuilder from './components/ArrayBuilder';
 import CodeOutput from './components/CodeOutput';
 import SmellMeter from './components/SmellMeter';
 import ImportModal from './components/ImportModal';
-import { Box, Github, RefreshCw, LayoutTemplate, Activity, X, FileInput } from 'lucide-react';
+import { Box, RefreshCw, LayoutTemplate, Activity, X, FileInput } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 
 const App: React.FC = () => {
   const [rootNode, setRootNode] = useState<ArrayNode>(DEFAULT_NODE);
